@@ -1,0 +1,6 @@
+/vendor/
+*.sqlite
+*.db
+*.log
+.DS_Store
+.idea/
